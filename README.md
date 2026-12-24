@@ -1,4 +1,4 @@
-# Model Weather & Football (NFL & Premier League)
-Big Data pipeline to create an ML model to predict Football (NFL/Premier League) game outcomes based on weather.
+# Model Corporate Bond Spreads based on U.S. Treasury Data
+Big Data pipeline to create an ML model to predict corporate bond spreads widening based on updated U.S. Treasury Bond data.
 
-Doc plan [here](https://drive.google.com/file/d/1AJ6HmxzXBNHaKFwvBvZVAXjPw06z8ejL/view?usp=sharing)
+
